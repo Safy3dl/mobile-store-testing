@@ -17,7 +17,7 @@ Manual test cases and bug reports for **[Mobile Store](https://safy3dl.github.io
 
 ## Files
 
-- [`Mobile Store test cases 3.xlsx`](Mobile%20Store%20test%20cases%202.xlsx)
+- [`Mobile Store test cases 3.xlsx`](Mobile%20Store%20test%20cases%203.xlsx)
   - **Test Cases** sheet: ID, module, steps, expected result, actual result, status and priority
   - **Bug Reports** sheet: steps to reproduce, expected vs actual result, severity, status, related test case and evidence
 - [`screenshots/`](screenshots): a screenshot or screen recording for every bug
